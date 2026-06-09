@@ -1,0 +1,28 @@
+# Segurança e Credenciais
+.env
+*.env
+credentials.json
+secrets.txt
+
+# Arquivos de Dados Locais e Relatórios
+*.csv
+*.xlsx
+relatorio_growth.csv
+
+# Python e Ambientes Virtuais
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+
+# Docker
+.docker/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
